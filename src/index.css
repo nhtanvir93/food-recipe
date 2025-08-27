@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@layer components {
+  .page__header {
+    @apply text-5xl my-6 block text-center mx-auto inline-block w-full;
+  }
+
+  .search {
+    @apply w-full rounded-2xl border-b-2 border-[#cec7c7] bg-white px-6 py-2 shadow outline-none;
+  }
+
+  .card {
+    @apply w-full h-full rounded-2xl bg-white p-10 relative;
+  }
+
+  .card__img {
+    @apply w-full rounded-2xl object-cover;
+  }
+
+  .card__secondary-heading {
+    @apply mt-6 text-sm font-bold tracking-wider text-teal-600;
+  }
+
+  .card__heading {
+    @apply mt-2 mb-10 text-2xl font-bold tracking-wider;
+  }
+
+  .card__btn {
+    @apply absolute bottom-4 rounded-2xl border bg-black px-4 py-2 text-center font-bold tracking-widest text-white capitalize  transition-all hover:border-black hover:bg-white hover:text-black;
+  }
+
+  .details-container {
+    @apply grid grid-cols-1 gap-4 w-full rounded-2xl bg-white p-10 shadow sm:grid-cols-2;
+  }
+
+  .details__img {
+    @apply rounded-2xl object-cover;
+  }
+
+  .details {
+    @apply h-full rounded-2xl p-2;
+  }
+
+  .details__secondary-heading {
+    @apply text-sm font-bold tracking-wider  text-teal-600;
+  }
+
+  .details__heading {
+    @apply mt-2 mb-6 text-2xl font-bold tracking-wider;
+  }
+
+  .details__btn {
+    @apply block w-full cursor-pointer rounded-2xl border bg-black px-4 py-2 text-center font-bold tracking-widest text-white capitalize transition-all hover:border-black hover:bg-white hover:text-black;
+  }
+
+  .details__desc {
+    @apply mt-4 p-2 text-justify leading-loose tracking-widest;
+  }
+
+  .error__msg {
+    @apply block rounded-2xl border-2 border-red-600 bg-red-600 p-2 m-2 text-center text-[30px] font-bold text-white shadow transition duration-300 ease-in-out hover:cursor-pointer hover:bg-white hover:text-red-600;
+  }
+
+  .nav {
+    @apply flex items-center justify-between p-5 shadow bg-white mb-8 tracking-wider;
+  }
+
+  .nav__brand {
+    @apply text-[24px] font-extrabold;
+  }
+
+  .nav__brand-text {
+    @apply transition-all duration-150 ease-linear hover:tracking-widest;
+  }
+
+  .nav__links {
+    @apply flex gap-4 font-bold;
+  }
+
+  .nav__link-item {
+    @apply transition duration-150 ease-linear hover:text-blue-800;
+  }
+}
+
+@layer base {
+  body {
+    background-color: rgba(128, 128, 128, 0.1);
+  }
+}
