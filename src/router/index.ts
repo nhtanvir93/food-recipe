@@ -1,4 +1,4 @@
-import { createBrowserRouter } from "react-router-dom";
+import { createBrowserRouter, redirect } from "react-router-dom";
 import FavoriteRecipeList from "../pages/recipes/favorite-recipe-list";
 import PaginatedRecipeList from "../pages/recipes/paginated-recipe-list";
 import RecipeDetails from "../pages/recipes/recipe-details";
@@ -9,6 +9,10 @@ const router = createBrowserRouter([
     path: "/",
     Component: App,
     children: [
+      {
+        index: true,
+        loader: () => redirect("/recipes"),
+      },
       {
         path: "recipes",
         children: [
