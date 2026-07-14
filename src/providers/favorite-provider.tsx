@@ -11,8 +11,9 @@ interface FavoriteContextType {
   removeFromFavorites: (id: number) => void;
 }
 
+// eslint-disable-next-line react-refresh/only-export-components
 export const FavoriteContext = createContext<FavoriteContextType | undefined>(
-  undefined
+  undefined,
 );
 
 const FavoriteContextProvider = ({ children }: Props) => {

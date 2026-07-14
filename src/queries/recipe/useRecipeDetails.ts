@@ -23,7 +23,8 @@ const useRecipeDetails = (id: string) => {
 
         const result: Recipe = await res.json();
         return result;
-      } catch (error: any) {
+        // eslint-disable-next-line @typescript-eslint/no-unused-vars
+      } catch (error: unknown) {
         console.log("errr");
         return null;
       }

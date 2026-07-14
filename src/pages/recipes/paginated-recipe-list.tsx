@@ -19,7 +19,7 @@ const PaginatedRecipeList = () => {
 
   useEffect(() => {
     search();
-  }, [searchKey]);
+  }, [searchKey, search]);
 
   return (
     <div>

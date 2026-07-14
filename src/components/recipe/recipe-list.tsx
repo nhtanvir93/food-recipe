@@ -1,4 +1,3 @@
-import Error from "../error";
 import RecipeCard from "./recipe-card";
 import type { Recipe } from "../../types/recipe";
 

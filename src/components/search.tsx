@@ -6,7 +6,7 @@ interface Props {
 }
 
 const Search = ({ initValue = "", onSearch }: Props) => {
-  let timeoutRef = useRef<number | null>(null);
+  const timeoutRef = useRef<number | null>(null);
   const [searchKey, setSearchKey] = useState(initValue);
 
   const handleChange = (newSearchKey: string) => {

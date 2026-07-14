@@ -11,7 +11,7 @@ const RecipeDetails = ({ recipe }: Props) => {
 
   if (!context) {
     throw new Error(
-      "RecipeDetails must be used within a FavoriteContextProvider"
+      "RecipeDetails must be used within a FavoriteContextProvider",
     );
   }
 
@@ -19,7 +19,7 @@ const RecipeDetails = ({ recipe }: Props) => {
 
   const added = useMemo(
     () => favorites.find((favorite) => favorite.id === recipe.id) !== undefined,
-    [favorites]
+    [favorites, recipe.id],
   );
 
   const handleToggleClick = () => {
